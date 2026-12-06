@@ -384,6 +384,8 @@ button { font: inherit; color: inherit; }
 .wstage { padding: clamp(20px, 4vw, 48px) var(--pad) clamp(32px, 5vw, 56px); display: grid; gap: 16px; align-content: start; justify-items: start; }
 .wstage .fit { width: 100%; --max: clamp(4.25rem, 2.6rem + 7vw, 9.5rem); --min: 1.7rem; }
 .wstage .crumbs { font-size: 0.9375rem; font-weight: 600; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; width: 100%; justify-content: space-between; }
+.wstage .crumb-trail { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.wstage .crumb-trail .sep, .wstage .crumb-trail [aria-current="page"] { color: var(--dim); font-weight: 500; }
 .wstage .crumbs a { display: inline-flex; align-items: center; min-height: 44px; }
 .wstage .crumbs .chip { color: var(--dim); }
 .wstage .pos { color: var(--dim); }
@@ -393,6 +395,7 @@ button { font: inherit; color: inherit; }
 .wbody { padding: clamp(28px, 5vw, 64px) var(--pad) clamp(56px, 8vw, 96px); display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(36px, 5vw, 56px); align-content: start; min-width: 0; }
 .wbody > section { min-width: 0; }
 .wbody h2 { font: 700 0.8125rem/1.2 var(--talk); letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-2); margin-bottom: 14px; }
+.wbody .lead-summary { color: var(--text-2); font-size: 1rem; line-height: 1.55; max-width: 60ch; margin: -4px 0 14px; text-wrap: pretty; }
 .wbody .tap { margin: -6px 0 14px; }
 .wbody .big { font: 400 clamp(1.3125rem, 1.15rem + 0.8vw, 1.75rem)/1.36 var(--word); max-width: 34ch; text-wrap: pretty; }
 .wbody .mid { font: 400 1.1875rem/1.5 var(--word); max-width: 54ch; text-wrap: pretty; }

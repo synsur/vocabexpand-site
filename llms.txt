@@ -1,0 +1,22 @@
+# VocabExpand
+
+> Say something new. One word a day. Every way four dictionaries print it.
+
+- Status: An iPhone app. Not released yet.
+- Platform: iPhone, with iOS 26.0 or later. It is built for iPhone only.
+- Publisher: Published by Revhance Inc.
+- Contact: support@vocabexpand.com
+- App privacy: No account. No tracking. No analytics.
+- Site privacy: No cookies. No analytics. No forms. Nothing loaded from anyone else.
+- Pricing: $29.99 a year or $4.99 a month, each with a 7-day free trial, or $79.99 once. VocabExpand is not released, so nothing can be downloaded or bought today.
+- Dictionaries: A way to say a word, a meaning and an origin rest on four dictionaries. Beside them, Wiktionary: the only source here for Englishes beyond the UK and the US. Each is shown under Wiktionary’s own label.
+- Lock Screen widget: One Lock Screen look (Tiles) is free and shows the day’s word in syllable tiles; VocabExpand+ adds two more looks, Word and Say.
+
+## Pages
+
+- [Home](https://vocabexpand.com/): An iPhone app, not released yet. One word a day with every pronunciation four dictionaries print, for US and UK English, plus a Lock Screen widget.
+- [The record](https://vocabexpand.com/record.html): One checked record per word: every way four dictionaries print it, who prints it, and the rules that keep it true.
+- [Words](https://vocabexpand.com/words/): The words VocabExpand has posted, A to Z. No word has been posted yet.
+- [Support](https://vocabexpand.com/support.html): Help with VocabExpand, an iPhone app that is not released yet: what it does, what it costs and how to reach us.
+- [Privacy](https://vocabexpand.com/privacy.html): VocabExpand has no account, no tracking and no analytics. What that means for the app and for this site.
+- [Terms](https://vocabexpand.com/terms.html): What VocabExpand, an iPhone app not released yet, gives: what is free, what VocabExpand+ adds and what it costs.

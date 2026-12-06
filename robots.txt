@@ -1,0 +1,6 @@
+# Allow all search engines and AI search crawlers (Googlebot, Bingbot,
+# OAI-SearchBot, PerplexityBot, Claude-SearchBot, Applebot, etc.).
+User-agent: *
+Allow: /
+
+Sitemap: https://vocabexpand.com/sitemap.xml

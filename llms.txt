@@ -1,13 +1,13 @@
 # VocabExpand
 
-> Say something new. One word a day. Every way four dictionaries print it.
+> Say something new. A word a day for iPhone, with every pronunciation four dictionaries print.
 
 - Status: For iPhone · iOS 26.0+
 - Platform: iPhone, with iOS 26.0 or later. It is built for iPhone only.
 - Publisher: Published by Revhance Inc.
 - Contact: support@vocabexpand.com
 - App privacy: No account. No tracking. No analytics.
-- Site privacy: No cookies. No analytics. No forms. Nothing loaded from anyone else.
+- Site privacy: No cookies. No analytics. No forms. Every file comes from this site.
 - Pricing: $29.99 a year or $4.99 a month, each with a 7-day free trial, or $79.99 once. VocabExpand is free on the App Store. VocabExpand+ is optional, inside the app.
 - Dictionaries: A way to say a word, a meaning and an origin rest on four dictionaries. Beside them, Wiktionary: the only source here for Englishes beyond the UK and the US. Each is shown under Wiktionary’s own label.
 - Lock Screen widget: One Lock Screen look (Tiles) is free and shows the day’s word in syllable tiles; VocabExpand+ adds two more looks, Word and Say.

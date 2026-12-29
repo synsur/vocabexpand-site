@@ -5,3 +5,7 @@ Copyright (c) 2003-2022 SIL International, under the SIL Open Font License 1.1 (
 They are renamed "VE Word" because the licence reserves the original names for unmodified copies.
 Changes: the characters are limited to Latin, the IPA blocks and the marks this site shows;
 hinting is removed; the files are packed as WOFF. Made by tools/site/tools/subset_fonts.py.
+
+VETalk.woff is a subset of Inter (Version 4.001;git-66647c0bb), Copyright 2020 The Inter Project Authors
+(github.com/rsms/inter), under the SIL Open Font License 1.1 (Inter-OFL.txt). Changes: Latin and
+punctuation only, weights 400 to 800, one optical size, hinting removed, packed as WOFF, renamed.
